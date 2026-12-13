@@ -3,124 +3,160 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Victor Tweed — Designer, Engineer, Author &amp; Architectural Dimensionalist</title>
-  <meta name="description" content="Victor Tweed — Designer, Engineer, Author &amp; Architectural Dimensionalist. Exploring built space, technical systems, light, and speculative narrative." />
+  <title>Victor Tweed — Designer, Author &amp; Spatial Technologist</title>
+  <meta name="description" content="Official hub of Victor Tweed: books, software projects, architectural lighting design, and spatial systems." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">VICTOR TWEED</a>
-      <nav class="site-nav" aria-label="Primary Navigation">
-        <a href="index.html" class="active" aria-current="page">Home</a>
-        <a href="stop-pouring-oil.html">AI Guide</a>
-        <a href="son-of-a-preacher-man.html">Memoir</a>
-        <a href="aureum-flux.html">Aureum Flux</a>
-        <a href="aureum-stellium.html">Aureum Stellium</a>
-        <a href="intentional-light.html">Light Manifesto</a>
-        <a href="project-enceladus.html">Enceladus</a>
-      </nav>
+    <div class="container nav-bar">
+      <a href="index.html" class="wordmark">Victor Tweed</a>
+      <ul class="nav-links">
+        <li><a href="#featured-book">Books</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="intentional-light.html">Lighting</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#subscribe" class="nav-cta">Subscribe</a></li>
+      </ul>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
-      <div class="container narrow">
-        <h1>Victor Tweed</h1>
-        <p class="subtitle">Designer, Engineer, Author &amp; Architectural Dimensionalist</p>
-        <p>
-          Trained in architecture, fluent in complex electrical systems, and perpetually curious about how light, geometry, and human perception actually work. By day I coordinate the invisible infrastructure that keeps real buildings running; the rest of the time I write books, build spatial tools, and investigate the patterns connecting physical space to human awareness.
-        </p>
+      <div class="container">
+        <span class="eyebrow">Architecture · Writing · Spatial Systems</span>
+        <h1>Designer, Author &amp; Spatial Technologist.</h1>
+        <p class="hero-sub">Exploring human-AI collaboration, speculative fiction, sacred geometry, and intentional light.</p>
       </div>
     </section>
 
-    <!-- Selected Works & Projects -->
-    <section class="content-section">
+    <!-- Featured Book Spotlight -->
+    <section class="spotlight-section" id="featured-book">
       <div class="container">
-        <h2>Works &amp; Initiatives</h2>
-        <div class="card-grid">
-          <article class="card">
-            <span class="badge">Non-Fiction &bull; Book</span>
-            <h3>Stop Pouring Oil in the Gas Tank</h3>
-            <p>
-              A human guide to understanding artificial intelligence—cutting through hype and fear to examine how these systems actually work and how we choose to live alongside them.
-            </p>
-            <a href="stop-pouring-oil.html" class="btn-link">Explore the Book &rarr;</a>
+        <div class="spotlight-card">
+          <div class="book-cover-placeholder">
+            <span class="cover-mock-author">Victor Tweed</span>
+            <div class="cover-mock-title">Stop Pouring Oil in the Gas Tank</div>
+          </div>
+          <div class="spotlight-content">
+            <span class="eyebrow">Forthcoming Release</span>
+            <h2>Stop Pouring Oil in the Gas Tank</h2>
+            <p class="spotlight-subtitle">A Human Guide to Understanding AI and Our Relationship With It</p>
+            <p>Most frustration with artificial intelligence comes from treating a statistical prediction engine like a human mind—or expecting a precision tool to read between the lines. This plain-English guide strips away the hype and fear to show how AI actually operates, why it hallucinates or flatters, and how to work with it clearly on human terms.</p>
+            <div class="btn-group">
+              <a href="stop-pouring-oil.html" class="btn btn-primary">Read Hook &amp; Chapter Outline</a>
+              <a href="#subscribe" class="btn btn-secondary">Notify Me at Launch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three-Column Directory -->
+    <section class="directory-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Work</h2>
+          <span class="eyebrow" style="margin-bottom:0;">01 — 03 Pillars</span>
+        </div>
+
+        <div class="grid-3">
+          <!-- Column 1: Books -->
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-index">01 / PUBLICATIONS</span>
+              <h3>Books &amp; Writing</h3>
+              <div class="project-item">
+                <h4><a href="stop-pouring-oil.html">Stop Pouring Oil in the Gas Tank</a> <span class="status-tag">In Progress</span></h4>
+                <p>A grounded, non-technical field guide to understanding large language models without surrender or panic. <a href="stop-pouring-oil.html">Read outline →</a></p>
+              </div>
+              <div class="project-item">
+                <h4><a href="son-of-a-preacher-man.html">Son of a Preacher Man</a> <span class="status-tag">In Progress</span></h4>
+                <p>A memoir of self-discovery tracing inherited belief, direct perception, and claiming an independent voice. <a href="son-of-a-preacher-man.html">View arc →</a></p>
+              </div>
+              <article class="card">
+                  <span class="badge">Fiction Trilogy &bull; In Development</span>
+                  <h3>Aureum Flux</h3>
+                  <p>
+                      A three-part speculative thriller exploring the hidden architecture beneath human history, the physics of perception, and what happens when two opposing forces share the same timeline.
+                  </p>
+                  <a href="aureum-flux.html" class="btn-link">Explore Aureum Flux &rarr;</a>
+              </article>
+            </div>
+            <span class="card-status-footer">Additional Releases · Coming Soon</span>
           </article>
 
-          <article class="card">
-            <span class="badge">Memoir &bull; In Development</span>
-            <h3>Son of a Preacher Man</h3>
-            <p>
-              A memoir of self-discovery tracing an unconventional path across cities, disciplines, and belief systems—guided by a single principle: intention is the direction of awareness.
-            </p>
-            <a href="son-of-a-preacher-man.html" class="btn-link">Read Overview &rarr;</a>
+          <!-- Column 2: Apps & Open Source -->
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-index">02 / INTERACTIVE &amp; CODE</span>
+              <h3>Apps &amp; Open Source</h3>
+              <div class="project-item">
+                  <h4><a href="aureum-stellium.html">Aureum Stellium</a> <span class="status-tag">In Development</span></h4>
+                  <p>An interactive astrological engine visualizing planetary geometry through 3D cymatic spherical wave interference. <a href="aureum-stellium.html">Explore architecture →</a></p>
+              </div>
+              <div class="project-item">
+                  <h4><a href="project-enceladus.html">Project Enceladus</a> <span class="status-tag">Open Source</span></h4>
+                  <p>3D seismic terrain and earthquake visualization built for spatial clarity and open exploration. <a href="project-enceladus.html">Explore commons →</a></p>
+              </div>
+            </div>
+            <span class="card-status-footer">Project Previews · Coming Soon</span>
           </article>
 
-          <article class="card">
-            <span class="badge">Speculative Fiction &bull; Trilogy</span>
-            <h3>Aureum Flux</h3>
-            <p>
-              A three-part speculative thriller exploring the hidden architecture beneath human history, the physics of perception, and what happens when two opposing forces share the same timeline.
-            </p>
-            <a href="aureum-flux.html" class="btn-link">Explore Aureum Flux &rarr;</a>
-          </article>
-
-          <article class="card">
-            <span class="badge">Application &bull; In Development</span>
-            <h3>Aureum Stellium</h3>
-            <p>
-              An interactive compatibility and spatial-pattern platform exploring how resonance, timing, and geometric alignment shape human connection.
-            </p>
-            <a href="aureum-stellium.html" class="btn-link">Explore Aureum Stellium &rarr;</a>
-          </article>
-
-          <article class="card">
-            <span class="badge">Design &amp; Research &bull; Essay</span>
-            <h3>A Manifesto for Intentional Light</h3>
-            <p>
-              An examination of circadian biology, spectral quality, and dark-sky stewardship—arguing for architectural lighting designed around human physiology rather than raw lumens.
-            </p>
-            <a href="intentional-light.html" class="btn-link">Read Manifesto &rarr;</a>
-          </article>
-
-          <article class="card">
-            <span class="badge">Open Architecture &bull; Initiative</span>
-            <h3>Project Enceladus</h3>
-            <p>
-              An open-source spatial and ecological design framework exploring resilient, self-sustaining environments built on sacred geometry and closed-loop systems.
-            </p>
-            <a href="project-enceladus.html" class="btn-link">Explore Initiative &rarr;</a>
+          <!-- Column 3: Lighting & Studio -->
+          <article class="pillar-card" id="studio">
+            <div>
+              <span class="pillar-index">03 / LIGHTING &amp; SPATIAL SYSTEMS</span>
+              <h3>Lighting &amp; Studio</h3>
+              <div class="project-item">
+                <h4><a href="intentional-light.html">A Manifesto for Intentional Light</a> <span class="status-tag">Published</span></h4>
+                <p>Core design philosophy covering darkness as primary material, circadian and ecological spectrum, zero trespass, and modular longevity. <a href="intentional-light.html">Read manifesto →</a></p>
+              </div>
+              <div class="project-item">
+                <h4>Daedalus Spatial Analytics</h4>
+                <p>NCQLP Lighting Certified (LC) architectural lighting design, commercial FAA Part 107 aerial data capture, and spatial systems consulting.</p>
+              </div>
+              <div class="project-item">
+                <h4>Aethelgard <span class="status-tag">In Design</span></h4>
+                <p>An open-source, parametric eco-village blueprint governed by sacred geometry, fractal scaling, and onsite self-reliance.</p>
+              </div>
+            </div>
+            <a href="intentional-light.html" class="card-link">Read the Lighting Manifesto →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Newsletter Dispatch -->
-    <section class="content-section">
-      <div class="container narrow">
-        <div class="newsletter-box">
-          <h2>Dispatches &amp; Release Notes</h2>
-          <p>
-            Occasional updates on new writing, design essays, and project milestones. No noise, no spam.
-          </p>
-          <form
-            action="https://buttondown.com/api/emails/embed-subscribe/victortweet"
-            method="post"
-            target="popupwindow"
-            onsubmit="window.open('https://buttondown.com/victortweet', 'popupwindow')"
-            class="newsletter-form"
-          >
-            <label for="bd-email" class="sr-only">Email address</label>
-            <input
-              type="email"
-              name="email"
-              id="bd-email"
-              placeholder="you@example.com"
-              required
-            />
-            <button type="submit">Subscribe</button>
+    <!-- Manifesto & Credentials -->
+    <section class="manifesto-section" id="about">
+      <div class="container">
+        <div class="manifesto-inner">
+          <span class="eyebrow">Practice &amp; Philosophy</span>
+          <h2>Intentional Design, Across Mediums</h2>
+          <p>Whether shaping architectural light, coordinating complex building systems, writing speculative fiction, or mapping human-machine boundaries, the underlying rule stays the same: clarity of structure determines the quality of the outcome.</p>
+          <div class="credentials-bar">
+            BA Architecture, Columbia University &nbsp;·&nbsp; NCQLP Lighting Certified (LC) &nbsp;·&nbsp; FAA Part 107 Remote Pilot &nbsp;·&nbsp; BIM/VDC Specialist
+          </div>
+          <a href="#subscribe" class="card-link">Join the dispatch list for upcoming releases →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mailing List Capture -->
+    <section class="subscribe-section" id="subscribe">
+      <div class="container">
+        <div class="subscribe-box">
+          <div>
+            <span class="eyebrow">Direct Updates</span>
+            <h2>Occasional Dispatches</h2>
+            <p>No social media algorithms or weekly clutter. Leave your email to receive a short note when a book publishes, an app enters beta, or a project ships.</p>
+          </div>
+          <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/victortweed" method="post" target="_blank">
+            <input type="hidden" value="1" name="embed" />
+            <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
           </form>
         </div>
       </div>
@@ -129,9 +165,14 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Victor Tweed. All rights reserved.</p>
-      <p>Los Angeles, CA</p>
+      <span>© 2026 Victor Tweed. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#featured-book">Books</a>
+        <a href="intentional-light.html">Lighting</a>
+        <a href="#subscribe">Updates</a>
+      </div>
     </div>
   </footer>
+
 </body>
 </html>
