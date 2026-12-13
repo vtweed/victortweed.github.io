@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Enceladus — Victor Tweed</title>
+  <meta name="description" content="Project Enceladus by Victor Tweed: an open-source 3D time-lapsed seismic wave, ground-deformation, and terrain visualization commons." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="wordmark">Victor Tweed</a>
+      <ul class="nav-links">
+        <li><a href="index.html#featured-book">Books</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="intentional-light.html">Lighting</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="#subscribe" class="nav-cta">Subscribe</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Project Header -->
+    <section class="hero" style="padding: 64px 0 56px;">
+      <div class="container">
+        <a href="index.html" class="back-link">← Back to Victor Tweed Hub</a>
+        <span class="eyebrow">Open Source · 3D Spatial & Seismic Commons</span>
+        <h1>Project Enceladus</h1>
+        <p class="spotlight-subtitle" style="margin-top: 12px; font-size: 1.2rem;">3D Seismic Wave Propagation & Terrain Deformation Commons</p>
+        <p class="hero-sub" style="margin-top: 18px;">An open-source, community-built spatial engine rendering earthquakes, ground-wave propagation, and basin soil response across three-dimensional terrain.</p>
+      </div>
+    </section>
+
+    <!-- Core Premise -->
+    <section class="spotlight-section" id="premise">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Premise</h2>
+          <span class="eyebrow" style="margin-bottom:0;">Spatial Clarity Over Flat Tables</span>
+        </div>
+
+        <div class="hook-callout">
+          <p>Seismic telemetry is typically published as two-dimensional map pins, raw waveform logs, or dense tabular catalogs that obscure how energy actually moves through real topography and sedimentary basins.</p>
+          <p><em>Project Enceladus</em> is designed as an open-source visual commons—inspired by distributed citizen-science initiatives—that turns open seismic feeds and geological datasets into an interactive 3D time-lapsed globe. Built around modular, well-scoped engineering tasks, it invites developers, geospatial analysts, and researchers to inspect fault geometry, P- and S-wave arrivals, and basin amplification directly on 3D terrain.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Architecture & Core Modules -->
+    <section class="directory-section" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <h2>Modular Architecture</h2>
+          <span class="eyebrow" style="margin-bottom:0;">01 — 04 Core Layers</span>
+        </div>
+
+        <div class="toc-list">
+          <article class="toc-row">
+            <span class="toc-num">01 / The Pulse</span>
+            <div class="toc-body">
+              <h3>Hypocenter & Fault Geometry</h3>
+              <p>Renders 3D subsurface hypocenters, rupture planes, and magnitude-scaled energy nodes beneath real-world elevation models—starting with a dedicated Los Angeles Basin testbed.</p>
+            </div>
+          </article>
+
+          <article class="toc-row">
+            <span class="toc-num">02 / The Ripple</span>
+            <div class="toc-body">
+              <h3>Time-Lapsed Wave Propagation</h3>
+              <p>Animates concentric primary (P-wave) and secondary (S-wave) arrival fronts across a playback timeline so observers can trace arrival delays and directional energy radiation in real time.</p>
+            </div>
+          </article>
+
+          <article class="toc-row">
+            <span class="toc-num">03 / Soil Shift</span>
+            <div class="toc-body">
+              <h3>Basin Amplification & Terrain Response</h3>
+              <p>Overlays geological basin depth, alluvium boundaries, and liquefaction susceptibility zones to visualize why soft sedimentary valleys amplify ground motion differently than surrounding bedrock.</p>
+            </div>
+          </article>
+
+          <article class="toc-row">
+            <span class="toc-num">04 / The Site Pin</span>
+            <div class="toc-body">
+              <h3>Open Coordinate Handoff & Space-Weather Roadmap</h3>
+              <p>Provides clean GPS site-pin telemetry and an open JSON schema for connecting public regional wave modeling with external structural analysis—alongside a planned solar-terrestrial layer tracking coronal holes, plasma filaments, and geomagnetic coupling.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance & Ecosystem Boundary -->
+    <section class="manifesto-section" id="commons">
+      <div class="container">
+        <div class="manifesto-inner">
+          <span class="eyebrow">Open Governance</span>
+          <h2>Public Commons vs. Private Digital Twins</h2>
+          <p>Project Enceladus operates strictly as an open-source public commons for regional seismic visualization, educational exploration, and community-contributed data parsers. Site-specific building digital twins, commercial drone photogrammetry, and proprietary engineering assessments remain cleanly separated under Daedalus Spatial Analytics.</p>
+          <div class="credentials-bar">
+            Stack: CesiumJS · Open GeoJSON / USGS Telemetry · Modular Good-First-Issue Architecture
+          </div>
+          <a href="#subscribe" class="card-link">Get notified when the public repository and LA Basin testbed open →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mailing List Capture -->
+    <section class="subscribe-section" id="subscribe">
+      <div class="container">
+        <div class="subscribe-box">
+          <div>
+            <span class="eyebrow">Open-Source Updates</span>
+            <h2>Follow Project Enceladus</h2>
+            <p>Leave your email to receive a direct note when the GitHub repository, starter CesiumJS testbed, and contributor issues go live.</p>
+          </div>
+          <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/victortweed" method="post" target="_blank">
+            <input type="hidden" value="1" name="embed" />
+            <input type="hidden" name="tag" value="project-enceladus" />
+            <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
+            <button type="submit" class="btn btn-primary">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Victor Tweed. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#premise">Premise</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#commons">Commons</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
