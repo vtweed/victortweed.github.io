@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Standing Wave — Newsletter Archive | Victor Tweed</title>
+  <meta name="description" content="Dispatches from the intersection of architectural lighting, reality capture, and human-centered AI by Victor Tweed." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="wordmark">Victor Tweed</a>
+      <ul class="nav-links">
+        <li><a href="index.html#featured-book">Books</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="intentional-light.html">Lighting</a></li>
+        <li><a href="newsletter.html" style="color: var(--accent-amber);">Newsletter</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#subscribe" class="nav-cta">Subscribe</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <a href="index.html" class="back-link">← Back to Hub</a>
+        <span class="eyebrow">The Standing Wave · Dispatch Archive</span>
+        <h1>The Standing Wave</h1>
+        <p class="hero-sub">Dispatches from the intersection of architectural lighting, reality capture, and human-centered AI—covering what I’m building, questioning, and writing about.</p>
+      </div>
+    </section>
+
+    <!-- Published Issues Archive -->
+    <section class="directory-section" id="archive">
+      <div class="container">
+        <div class="section-header">
+          <h2>Published Dispatches</h2>
+          <span class="eyebrow" style="margin-bottom:0;">Archive · Updated Monthly</span>
+        </div>
+
+        <div class="toc-list" id="issue-list">
+          <!-- Issue #001 -->
+          <article class="toc-row">
+            <div class="toc-num">
+              Issue #001<br />
+              <span style="color: var(--text-muted); font-size: 0.72rem;">Dec 14, 2026</span>
+            </div>
+            <div class="toc-body">
+              <h3>
+                <a href="https://buttondown.com/victortweed/archive/issue-001-your-reflection-is-a-lie/" target="_blank" rel="noopener noreferrer">
+                  Your Reflection is a Lie.
+                </a>
+              </h3>
+              <p>The fork, the mirror, and what light actually does—from a low-grade galvanic shock on a bar stool in DTLA to why free electrons, not bouncing rays, create the image you see.</p>
+              <a href="https://buttondown.com/victortweed/archive/issue-001-your-reflection-is-a-lie/" target="_blank" rel="noopener noreferrer" class="card-link">Read full dispatch →</a>
+            </div>
+          </article>
+
+          <!-- Upcoming Issue Preview -->
+          <article class="toc-row" style="opacity: 0.72; border-style: dashed;">
+            <div class="toc-num">
+              Issue #002<br />
+              <span style="color: var(--text-muted); font-size: 0.72rem;">January 2027</span>
+            </div>
+            <div class="toc-body">
+              <h3>Beyond Foot Candles: Designing for Visual Adaptation and Shadow <span class="status-tag">Forthcoming</span></h3>
+              <p>Why raw horizontal illuminance metrics miss how the human eye actually adapts across threshold transitions, contrast ratios, and spatial shadow.</p>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 28px;">
+          <a href="https://buttondown.com/victortweed/archive" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            View Full Buttondown Archive ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mailing List Capture -->
+    <section class="subscribe-section" id="subscribe">
+      <div class="container">
+        <div class="subscribe-box">
+          <div>
+            <span class="eyebrow">Direct Delivery</span>
+            <h2>Subscribe to The Standing Wave</h2>
+            <p>No social media algorithms or weekly clutter. Receive new monthly essays on intentional light, spatial systems, and human-scale technology directly in your inbox.</p>
+          </div>
+          <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/victortweed" method="post" target="_blank">
+            <input type="hidden" value="1" name="embed" />
+            <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Victor Tweed. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html#featured-book">Books</a>
+        <a href="intentional-light.html">Lighting</a>
+        <a href="newsletter.html">Newsletter</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auto-sync new Buttondown issues from RSS when published -->
+  <script>
+    (async function syncStandingWaveRSS() {
+      const rssUrl = 'https://buttondown.com/victortweed/rss';
+      const proxyUrl = 'https://api.allorigins.win/raw?url=' + encodeURIComponent(rssUrl);
+      const listEl = document.getElementById('issue-list');
+      if (!listEl) return;
+
+      try {
+        const res = await fetch(proxyUrl);
+        if (!res.ok) return;
+        const xmlText = await res.text();
+        const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+        const items = Array.from(doc.querySelectorAll('item'));
+        if (!items.length) return;
+
+        // Collect URLs already rendered on the page so Issue #001 isn't duplicated
+        const existingLinks = new Set(
+          Array.from(listEl.querySelectorAll('a')).map(a => a.href.replace(/\/$/, ''))
+        );
+
+        items.reverse().forEach((item) => {
+          const title = item.querySelector('title')?.textContent?.trim() || 'Untitled Dispatch';
+          const link = (item.querySelector('link')?.textContent?.trim() || '').replace(/\/$/, '');
+          const pubDateRaw = item.querySelector('pubDate')?.textContent?.trim();
+          const desc = item.querySelector('description')?.textContent?.replace(/<[^>]*>/g, '').trim() || '';
+
+          if (!link || existingLinks.has(link)) return;
+
+          const dateLabel = pubDateRaw
+            ? new Date(pubDateRaw).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+            : 'Dispatch';
+
+          const article = document.createElement('article');
+          article.className = 'toc-row';
+          article.innerHTML = `
+            <div class="toc-num">
+              Dispatch<br />
+              <span style="color: var(--text-muted); font-size: 0.72rem;">${dateLabel}</span>
+            </div>
+            <div class="toc-body">
+              <h3><a href="${link}/" target="_blank" rel="noopener noreferrer">${title}</a></h3>
+              <p>${desc}</p>
+              <a href="${link}/" target="_blank" rel="noopener noreferrer" class="card-link">Read full dispatch →</a>
+            </div>
+          `;
+          listEl.prepend(article);
+        });
+      } catch (_) {
+        // Fails silently; static archive cards remain intact
+      }
+    })();
+  </script>
+
+</body>
+</html>
