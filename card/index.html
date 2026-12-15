@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Victor Tweed — Architectural Dimensionalist</title>
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #141417;
+      --border: #26262b;
+      --accent: #6e1414;
+      --accent-hover: #8a1b1b;
+      --text: #f2f2f3;
+      --muted: #9a9aa3;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 620px;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    header {
+      border-left: 3px solid var(--accent);
+      padding-left: 1.1rem;
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1rem;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn:hover {
+      border-color: #44444d;
+      background: #1b1b20;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.35rem;
+    }
+
+    .panel-label {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .media-slot {
+      border: 1px dashed var(--border);
+      border-radius: 4px;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .media-slot video {
+      width: 100%;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .link-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .link-list a {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      padding: 0.85rem 1rem;
+      background: #101013;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .link-list a:hover {
+      border-color: var(--accent);
+      transform: translateX(2px);
+    }
+
+    .link-title {
+      font-weight: 500;
+      font-size: 0.98rem;
+      display: block;
+    }
+
+    .link-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: block;
+      margin-top: 0.2rem;
+    }
+
+    footer {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 480px) {
+      .actions {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">Los Angeles · Direct Card Link</p>
+      <h1>Victor Tweed</h1>
+      <p class="subtitle">Architectural Dimensionalist · Designer · Author</p>
+    </header>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:victor@victortweed.com">Email Victor</a>
+      <button class="btn" id="save-vcard" type="button">Save Contact (.vcf)</button>
+    </div>
+
+    <!-- MEDIA / VIDEO DISPATCH SLOT
+         When you're ready to add a video, replace the <p> inside .media-slot with:
+         <video controls preload="metadata" poster="./media/card-poster.jpg">
+           <source src="./media/card-dispatch.mp4" type="video/mp4" />
+         </video>
+    -->
+    <section class="panel" aria-labelledby="dispatch-heading">
+      <p class="panel-label" id="dispatch-heading">Field Dispatch</p>
+      <div class="media-slot">
+        <p>Notes on space, perception, light, and intentional systems. Video dispatches coming soon.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="work-heading">
+      <p class="panel-label" id="work-heading">Selected Work & Writing</p>
+      <ul class="link-list">
+        <li>
+          <a href="/me">
+            <span class="link-title">Profile & Overview (/me)</span>
+            <span class="link-desc">Background, architectural practice, and current focus.</span>
+          </a>
+        </li>
+        <li>
+          <a href="/">
+            <span class="link-title">The Standing Wave & Essays</span>
+            <span class="link-desc">Writing on perception, light, and our relationship with AI.</span>
+          </a>
+        </li>
+        <li>
+          <a href="/daedalus.html">
+            <span class="link-title">Daedalus Spatial Analytics & Project Enceladus</span>
+            <span class="link-desc">3D photogrammetry, lighting systems, and seismic wave visualization.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>victor@victortweed.com</span>
+      <span><a href="https://www.victortweed.com">victortweed.com</a></span>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("save-vcard").addEventListener("click", () => {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Tweed;Victor;;;",
+        "FN:Victor Tweed",
+        "TITLE:Architectural Dimensionalist",
+        "EMAIL;TYPE=INTERNET,PREF:victor@victortweed.com",
+        "URL:https://www.victortweed.com",
+        "ADR;TYPE=WORK:;;Los Angeles;CA;;;USA",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Victor_Tweed.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
