@@ -33,8 +33,6 @@ html {
   font-family: var(--font-sans);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  max-width: 100%;
-  overflow-x: clip;
 }
 
 body {
@@ -42,8 +40,6 @@ body {
     linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
   background-size: 48px 48px;
-  max-width: 100%;
-  overflow-x: clip;
 }
 
 a {
