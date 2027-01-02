@@ -23,6 +23,7 @@ body {
   background: var(--bg-page);
   color: var(--text-primary);
   font-family: var(--font-sans);
+  line-height: 1.6;
 }
 
 /* Tiered Header & Navigation */
@@ -36,7 +37,8 @@ body {
   border-bottom: 1px solid var(--border-hairline);
 }
 
-.nav-container {
+.nav-container,
+.container.nav-bar {
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 1.5rem;
@@ -47,15 +49,18 @@ body {
   gap: 2rem;
 }
 
-.brand-mark {
+.brand-mark,
+.wordmark {
   display: flex;
   flex-direction: column;
   text-decoration: none;
+  color: var(--text-primary);
   line-height: 1.15;
+  white-space: nowrap;
 }
 
-.brand-name {
-  color: var(--text-primary);
+.brand-name,
+.wordmark {
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -76,7 +81,8 @@ body {
   gap: 2rem;
 }
 
-.nav-list {
+.nav-list,
+.nav-links {
   display: flex;
   align-items: center;
   list-style: none;
@@ -89,7 +95,8 @@ body {
   position: relative;
 }
 
-.nav-link {
+.nav-link,
+.nav-links a {
   color: var(--text-muted);
   text-decoration: none;
   font-size: 0.875rem;
@@ -104,7 +111,9 @@ body {
 
 .nav-link:hover,
 .nav-link:focus-visible,
-.nav-item:hover > .nav-link {
+.nav-item:hover > .nav-link,
+.nav-links a:hover,
+.nav-links a:focus-visible {
   color: var(--text-primary);
 }
 
@@ -192,6 +201,7 @@ body {
   padding: 0.5rem 1rem;
   border: 1px solid var(--border-hairline);
   border-radius: 3px;
+  white-space: nowrap;
   transition: border-color 0.18s ease, background 0.18s ease;
 }
 
@@ -206,7 +216,13 @@ body {
   display: none;
 }
 
-/* Hero Carousel */
+/* Shared Containers & Hero */
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
 .hero {
   background: radial-gradient(circle at 80% 20%, rgba(201, 169, 110, 0.06), transparent 45%), var(--bg-page);
   border-bottom: 1px solid var(--border-hairline);
@@ -250,20 +266,22 @@ body {
   pointer-events: auto;
 }
 
-.hero-tag {
+.hero-tag,
+.eyebrow {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent);
   border: 1px solid rgba(201, 169, 110, 0.35);
   padding: 0.22rem 0.55rem;
   border-radius: 2px;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
 }
 
-.hero-title {
+.hero-title,
+.hero h1 {
   margin: 0 0 1rem;
   font-size: clamp(2.1rem, 4.4vw, 3.35rem);
   font-weight: 600;
@@ -272,12 +290,28 @@ body {
   color: var(--text-primary);
 }
 
-.hero-copy {
-  margin: 0 0 2rem;
+.hero-copy,
+.hero-sub {
+  margin: 0 0 1.75rem;
   font-size: 1.08rem;
   line-height: 1.6;
   color: var(--text-muted);
-  max-width: 60ch;
+  max-width: 62ch;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  text-decoration: underline;
 }
 
 .hero-actions {
@@ -343,12 +377,6 @@ body {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-
-.hero-dot:hover,
-.hero-dot:focus-visible {
-  color: var(--text-primary);
 }
 
 .hero-dot.is-active {
@@ -356,16 +384,17 @@ body {
   border-top-color: var(--accent);
 }
 
-/* Daedalus Pipeline Cards */
+/* Book & Editorial Sections */
+.spotlight-section,
+.directory-section,
 .pipelines-section {
   background: var(--bg-page);
   border-bottom: 1px solid var(--border-hairline);
-  padding: 4.5rem 1.5rem;
+  padding: 4rem 0;
 }
 
-.pipelines-inner {
-  max-width: 1180px;
-  margin: 0 auto;
+.section-header {
+  margin-bottom: 1.5rem;
 }
 
 .section-eyebrow {
@@ -374,15 +403,85 @@ body {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--text-muted);
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.5rem;
 }
 
-.section-title {
-  font-size: clamp(1.65rem, 3vw, 2.2rem);
+.section-title,
+.section-header h2 {
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--text-primary);
-  margin: 0 0 2.25rem;
+  margin: 0 0 0.35rem;
+}
+
+.section-meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin: 0.5rem 0 0;
+}
+
+.hook-callout {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  padding: 1.75rem 2rem;
+  color: var(--text-primary);
+}
+
+.hook-callout p {
+  margin: 0 0 1rem;
+  color: var(--text-primary);
+}
+
+.hook-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-group {
+  margin-top: 2.25rem;
+}
+
+.chapter-group h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0 0 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.chapter-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.chapter-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 4px;
+  padding: 1.35rem 1.5rem;
+}
+
+.chapter-card h4 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.chapter-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+/* Daedalus Pipeline Cards */
+.pipelines-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
 }
 
 .pipeline-grid {
@@ -398,12 +497,6 @@ body {
   border: 1px solid var(--border-hairline);
   border-radius: 4px;
   padding: 2rem;
-  transition: border-color 0.2s ease, transform 0.2s ease;
-}
-
-.pipeline-card:hover {
-  border-color: rgba(201, 169, 110, 0.45);
-  transform: translateY(-2px);
 }
 
 .pipeline-meta {
@@ -411,22 +504,22 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.pipeline-index,
+.pipeline-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .pipeline-index {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--text-muted);
 }
 
 .pipeline-tag {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--accent);
   border: 1px solid rgba(201, 169, 110, 0.35);
   padding: 0.18rem 0.48rem;
@@ -435,70 +528,42 @@ body {
 
 .pipeline-title {
   font-size: 1.35rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--text-primary);
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.75rem;
 }
 
 .pipeline-copy {
-  font-size: 0.95rem;
-  line-height: 1.62;
   color: var(--text-muted);
   margin: 0 0 1.5rem;
 }
 
-.pipeline-specs {
-  list-style: none;
-  margin: 0 0 1.75rem;
-  padding: 1rem 0 0;
-  border-top: 1px solid var(--border-hairline);
-  display: grid;
-  gap: 0.65rem;
-}
-
-.pipeline-specs li {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  font-size: 0.84rem;
-  color: var(--text-primary);
-  line-height: 1.45;
-}
-
-.pipeline-specs li span {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  flex-shrink: 0;
-}
-
 .pipeline-link {
   margin-top: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  font-size: 0.86rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
   color: var(--accent);
   text-decoration: none;
-  transition: opacity 0.18s ease, transform 0.18s ease;
+  font-weight: 500;
 }
 
-.pipeline-link:hover,
-.pipeline-link:focus-visible {
-  opacity: 0.85;
+.site-footer {
+  padding: 2.25rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
 }
 
-.pipeline-link span {
-  transition: transform 0.18s ease;
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
-.pipeline-link:hover span {
-  transform: translateX(3px);
+.site-footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--text-primary);
 }
 
 @media (max-width: 820px) {
@@ -517,7 +582,6 @@ body {
     height: 1.5px;
     width: 22px;
     position: relative;
-    transition: transform 0.2s ease, background 0.2s ease;
   }
 
   .nav-toggle-label span::before,
@@ -548,7 +612,8 @@ body {
     display: flex;
   }
 
-  .nav-list {
+  .nav-list,
+  .nav-links {
     flex-direction: column;
     align-items: stretch;
     gap: 0.25rem;
@@ -581,24 +646,5 @@ body {
 @media (max-width: 760px) {
   .pipeline-grid {
     grid-template-columns: 1fr;
-  }
-
-  .pipeline-card {
-    padding: 1.5rem;
-  }
-
-  .pipeline-specs li {
-    flex-direction: column;
-    gap: 0.2rem;
-  }
-}
-
-@media (max-width: 640px) {
-  .hero {
-    padding: 3.75rem 1.25rem 3.25rem;
-  }
-
-  .hero-stage {
-    min-height: 310px;
   }
 }
