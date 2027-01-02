@@ -28,7 +28,7 @@
             <ul class="dropdown-menu">
               <li><a href="/daedalus.html">Daedalus Spatial Analytics <span class="nav-tag">Active</span></a></li>
               <li><a href="/lighting-controls.html">Lighting Controls &amp; Daylighting</a></li>
-              <li><a href="/manifesto.html">A Manifesto for Intentional Light</a></li>
+              <li><a href="/intentional-light.html">A Manifesto for Intentional Light</a></li>
             </ul>
           </li>
 
@@ -37,9 +37,9 @@
               Books <span class="caret" aria-hidden="true">▾</span>
             </a>
             <ul class="dropdown-menu">
-              <li><a href="/books.html#pinocchio">The Pinocchio Effect <span class="nav-tag">Apr 2027</span></a></li>
-              <li><a href="/books.html#memoir">Son Of A Preacher Man</a></li>
-              <li><a href="/books.html#aureum">The Aureum Flux</a></li>
+              <li><a href="/pinocchio-illusion.html">The Pinocchio Effect <span class="nav-tag">Apr 2027</span></a></li>
+              <li><a href="/son-of-a-preacher-man.html">Son Of A Preacher Man</a></li>
+              <li><a href="/aureum-flux.html">The Aureum Flux</a></li>
             </ul>
           </li>
 
@@ -48,12 +48,12 @@
           </li>
 
           <li class="nav-item has-dropdown">
-            <a href="/studio.html" class="nav-link">
+            <a href="/projects.html" class="nav-link">
               Studio <span class="caret" aria-hidden="true">▾</span>
             </a>
             <ul class="dropdown-menu">
-              <li><a href="/studio.html#aethelgard">Aethelgard Village</a></li>
-              <li><a href="/studio.html#stellium">Aureum Stellium</a></li>
+              <li><a href="/aethelgard.html">Aethelgard Village</a></li>
+              <li><a href="/aureum-stellium.html">Aureum Stellium</a></li>
             </ul>
           </li>
         </ul>
@@ -64,23 +64,25 @@
   </header>
 
   <main>
+    <!-- Hero Carousel: Active Work Only -->
     <section class="hero" aria-label="Featured Active Work">
       <div class="hero-inner">
         <p class="hero-eyebrow">Victor Tweed &nbsp;·&nbsp; Designer, Engineer, Author &amp; Architectural Dimensionalist</p>
 
         <div class="hero-stage" role="region" aria-roledescription="carousel" aria-label="Active projects">
+          <!-- Slide 1: Daedalus Spatial Analytics -->
           <article class="hero-slide is-active" aria-hidden="false">
             <span class="hero-tag">Active Practice</span>
             <h1 class="hero-title">Daedalus Spatial Analytics</h1>
             <p class="hero-copy">
-              Commercial drone data capture, precision photometric audits, and lighting controls &amp; daylighting for dark-sky and architectural compliance.
+              Commercial drone data capture, Scan-to-Revit geometry pipelines, concrete verification heat maps, and precision photometric audits.
             </p>
             <div class="hero-actions">
               <a href="/daedalus.html" class="btn-primary">Explore Daedalus</a>
-              <a href="/lighting-controls.html" class="btn-ghost">Lighting Controls</a>
             </div>
           </article>
 
+          <!-- Slide 2: The Pinocchio Effect -->
           <article class="hero-slide" aria-hidden="true">
             <span class="hero-tag">Releasing Apr 2027</span>
             <h2 class="hero-title">The Pinocchio Effect</h2>
@@ -88,20 +90,21 @@
               A human guide to AI, projection, and how to keep a grip on the strings—shipping April 13, 2027.
             </p>
             <div class="hero-actions">
-              <a href="/books.html#pinocchio" class="btn-primary">View the Book</a>
+              <a href="/pinocchio-illusion.html" class="btn-primary">View the Book</a>
               <a href="/newsletter.html" class="btn-ghost">Get Release Alerts</a>
             </div>
           </article>
 
+          <!-- Slide 3: The Standing Wave -->
           <article class="hero-slide" aria-hidden="true">
             <span class="hero-tag">Issue #002 · Jan 15</span>
             <h2 class="hero-title">The Standing Wave</h2>
             <p class="hero-copy">
-              Field notes on light, spatial systems, and signal over noise—delivered straight from the studio.
+              Field notes on light, perception, spatial systems, and signal over noise—delivered straight from the studio.
             </p>
             <div class="hero-actions">
               <a href="/newsletter.html" class="btn-primary">Read the Dispatch</a>
-              <a href="/studio.html" class="btn-ghost">Browse Studio R&amp;D</a>
+              <a href="/newsletter.html#subscribe" class="btn-ghost">Subscribe</a>
             </div>
           </article>
         </div>
@@ -119,7 +122,52 @@
         </div>
       </div>
     </section>
+
+    <!-- Lower Tier: In Development / Studio -->
+    <section class="pipelines-section" aria-labelledby="studio-heading">
+      <div class="pipelines-inner">
+        <p class="section-eyebrow">Studio &nbsp;·&nbsp; In Development</p>
+        <h2 id="studio-heading" class="section-title">Long-Horizon Projects</h2>
+
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <div class="pipeline-meta">
+              <span class="pipeline-index">Concept</span>
+              <span class="pipeline-tag">Architecture</span>
+            </div>
+            <h3 class="pipeline-title">Aethelgard Village</h3>
+            <p class="pipeline-copy">
+              An off-grid senior equity co-op and eco-community built around habitat connection, dark-sky circadian lighting, and modular living.
+            </p>
+            <a href="/aethelgard.html" class="pipeline-link">
+              View Concept <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-meta">
+              <span class="pipeline-index">Fiction</span>
+              <span class="pipeline-tag">Trilogy</span>
+            </div>
+            <h3 class="pipeline-title">The Aureum Flux</h3>
+            <p class="pipeline-copy">
+              A speculative fiction trilogy exploring permanence, perception, and the quiet friction between human and immortal timelines.
+            </p>
+            <a href="/aureum-flux.html" class="pipeline-link">
+              Explore the Series <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer style="border-top: 1px solid var(--border-hairline); padding: 2rem 1.5rem; font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted);">
+    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;">
+      <span>© 2027 Victor Tweed</span>
+      <span>Los Angeles, CA &nbsp;·&nbsp; <a href="mailto:victor@victortweed.com" style="color: var(--text-muted); text-decoration: none;">victor@victortweed.com</a></span>
+    </div>
+  </footer>
 
   <script>
     (function () {
