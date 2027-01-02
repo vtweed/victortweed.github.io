@@ -1,189 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Daedalus Spatial Analytics | Victor Tweed</title>
-  <meta name="description" content="Automated reality-capture intelligence, native Revit AVF heatmaps, ASTM E1155 slab compliance, and Dark Sky photometric auditing." />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-bar">
-      <a href="index.html" class="wordmark">VICTOR TWEED</a>
-      <ul class="nav-links">
-        <li><a href="index.html#featured-book">Books</a></li>
-        <li><a href="projects.html" style="color: var(--accent-amber);">Projects</a></li>
-        <li><a href="lighting.html">Lighting</a></li>
-        <li><a href="newsletter.html">Newsletter</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="#subscribe" class="nav-cta">Subscribe</a></li>
-      </ul>
+    <div class="nav-container">
+      <a href="/index.html" class="brand-mark">
+        <span class="brand-name">VICTOR TWEED</span>
+        <span class="brand-sub">Spatial · Lighting · Author</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <a href="/daedalus.html" class="nav-link">
+              Work <span class="caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="/daedalus.html">Daedalus Spatial Analytics <span class="nav-tag">Active</span></a></li>
+              <li><a href="/lighting-controls.html">Lighting Controls &amp; Daylighting</a></li>
+              <li><a href="/manifesto.html">A Manifesto for Intentional Light</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="/books.html" class="nav-link">
+              Books <span class="caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="/books.html#pinocchio">The Pinocchio Effect <span class="nav-tag">Apr 2027</span></a></li>
+              <li><a href="/books.html#memoir">Son Of A Preacher Man</a></li>
+              <li><a href="/books.html#aureum">The Aureum Flux</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="/newsletter.html" class="nav-link">Dispatch</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="/studio.html" class="nav-link">
+              Studio <span class="caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="/studio.html#aethelgard">Aethelgard Village</a></li>
+              <li><a href="/studio.html#stellium">Aureum Stellium</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <a href="/about.html" class="nav-cta">About / Contact</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container">
-        <div class="eyebrow">
-          <span>SPATIAL INTELLIGENCE</span>
-          <span class="divider">/</span>
-          <span>REALITY CAPTURE</span>
-          <span class="divider">/</span>
-          <span>VDC AUTOMATION</span>
-        </div>
-        <h1>Daedalus Spatial Analytics</h1>
-        <p class="lead">
-          Automated reality-capture intelligence for the built and natural environment. Bridging FAA Part 107 field photogrammetry with a headless cloud processing engine, Daedalus converts raw point clouds into native Revit heatmaps, certified ASTM E1155 slab audits, and Dark Sky photometric assessments—delivering engineering answers without workstation bloat.
-        </p>
-        <div class="meta-bar">
-          <div class="meta-item">
-            <span class="meta-label">ENTITY STRUCTURE</span>
-            <span class="meta-value">Daedalus Spatial Analytics + Daedalus Data Capture</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">CREDENTIALS</span>
-            <span class="meta-value">NCQLP Lighting Certified (LC) • FAA Part 107</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">TARGET STACK</span>
-            <span class="meta-value">Revit API / AVF • GeoTIFF DEM • ASTM E1155</span>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="pipelines-section" aria-labelledby="pipelines-heading">
+      <div class="pipelines-inner">
+        <p class="section-eyebrow">Daedalus Data Capture &nbsp;·&nbsp; CAP Division</p>
+        <h1 id="pipelines-heading" class="section-title">Point-Cloud &amp; Verification Pipelines</h1>
 
-    <!-- 01: The Problem & Pipeline Architecture -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-num">01</span>
-          <h2>Architecture & The Spatial Node Engine</h2>
-        </div>
-        <div class="two-col">
-          <div class="prose-block">
-            <p>
-              Field scans generate multi-gigabyte point clouds (<code>.las</code>, <code>.laz</code>, <code>.e57</code>) that stall design workstations and force VDC teams into hours of manual cleanup. Daedalus decouples heavy spatial mathematics from local BIM hardware.
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <div class="pipeline-meta">
+              <span class="pipeline-index">Pipeline 01</span>
+              <span class="pipeline-tag">BIM / VDC</span>
+            </div>
+            <h2 class="pipeline-title">Scan-to-Revit Geometry</h2>
+            <p class="pipeline-copy">
+              Photogrammetry and point-cloud capture converted into clean, native Revit geometry—built for coordination, clash detection, and as-built documentation rather than heavy raw cloud overlays.
             </p>
-            <p>
-              Raw captures route through an asynchronous, containerized processing pipeline that strips sensor noise, isolates true ground surfaces, preserves original Coordinate Reference System (CRS) projections, and returns lightweight, model-ready deliverables.
-            </p>
-          </div>
-          <div class="pipeline-box">
-            <div class="pipeline-step">
-              <span class="step-tag">INGEST</span>
-              <span class="step-desc">Direct cloud storage handoff & CRS header lock</span>
-            </div>
-            <div class="pipeline-step">
-              <span class="step-tag">FILTER</span>
-              <span class="step-desc">Statistical Outlier Removal (SOR) & Cloth Simulation Filtering (CSF)</span>
-            </div>
-            <div class="pipeline-step">
-              <span class="step-tag">COMPUTE</span>
-              <span class="step-desc">ASTM E1155 profiles, photometric ray vectors & 32-bit DEM rasterization</span>
-            </div>
-            <div class="pipeline-step">
-              <span class="step-tag">DELIVER</span>
-              <span class="step-desc">Native Revit AVF scalar overlays, CAD cut/fill maps & PDF audit reports</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02: Core Capabilities Grid -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-num">02</span>
-          <h2>Core Analytical Domains</h2>
-        </div>
-        <div class="card-grid">
-          <article class="arch-card">
-            <div class="card-kicker">BUILT ENVIRONMENT // VDC</div>
-            <h3>ASTM E1155 Concrete Slab Audits</h3>
-            <p>
-              Automated 10-inch linear profile sampling across freshly placed slabs within the critical 72-hour compliance window. Outputs composite and local Floor Flatness (F<sub>F</sub>) and Floor Levelness (F<sub>L</sub>) compliance reports alongside cut/fill grinding overlays.
-            </p>
+            <ul class="pipeline-specs">
+              <li><span>Input</span>Photogrammetry / Point Clouds (.las, .e57, .rcp)</li>
+              <li><span>Output</span>Structured Revit Geometry &amp; As-Built Model</li>
+              <li><span>Use Case</span>Coordination, Retrofit &amp; Existing Conditions</li>
+            </ul>
+            <a href="mailto:victor@victortweed.com?subject=Scan-to-Revit%20Pipeline%20Inquiry" class="pipeline-link">
+              Scope a Capture <span aria-hidden="true">→</span>
+            </a>
           </article>
 
-          <article class="arch-card">
-            <div class="card-kicker">BIM INTEGRATION // REVIT API</div>
-            <h3>Native Revit AVF Heatmaps</h3>
-            <p>
-              Replaces multi-gigabyte point cloud links with lightweight scalar elevation gradients painted directly onto native Revit floor faces via the Analysis Visualization Framework (AVF)—preserving model responsiveness for coordination teams.
-            </p>
-          </article>
-
-          <article class="arch-card">
-            <div class="card-kicker">PHOTOMETRICS // DARK SKY</div>
-            <h3>3D Site Lighting & Trespass Audits</h3>
-            <p>
-              Extracts installed luminaire aiming vectors to verify IES BUG uplight cutoffs, models vertical property-line light trespass curtains, and evaluates upward reflected skyglow across site hardscapes.
-            </p>
-          </article>
-
-          <article class="arch-card">
-            <div class="card-kicker">NATURAL ENVIRONMENT // TERRAIN</div>
-            <h3>Micro-Hydrology & Differential Terrain</h3>
-            <p>
-              Generates high-resolution Digital Elevation Models (DEMs) and native Revit topography surfaces for localized stormwater pooling analysis, differential erosion tracking, and habitat restoration grading.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03: Engagement Tracks -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-num">03</span>
-          <h2>Engagement Tracks</h2>
-        </div>
-        <div class="tracks-list">
-          <div class="track-row">
-            <div class="track-title">01 / Cloud Processing Bureau</div>
-            <div class="track-detail">
-              Upload existing <code>.las</code> or <code>.laz</code> scan datasets for automated noise scrubbing, ground classification, 32-bit GeoTIFF DEM extraction, and ASTM E1155 compliance reporting.
+          <article class="pipeline-card">
+            <div class="pipeline-meta">
+              <span class="pipeline-index">Pipeline 02</span>
+              <span class="pipeline-tag">QA / QC</span>
             </div>
-          </div>
-          <div class="track-row">
-            <div class="track-title">02 / Turnkey Capture + Scan-to-BIM</div>
-            <div class="track-detail">
-              End-to-end FAA Part 107 aerial photogrammetry via <strong>Daedalus Data Capture</strong> paired with QA/QC-verified native Revit modeling and topography generation.
-            </div>
-          </div>
-          <div class="track-row">
-            <div class="track-title">03 / Enterprise & Manufacturer Tooling</div>
-            <div class="track-detail">
-              Custom Revit/Dynamo compliance add-ins and automated photometric submittal tools built for architectural lighting manufacturers and commercial VDC departments.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Inquiry / Project Bridge -->
-    <section class="section cta-section" id="subscribe">
-      <div class="container cta-inner">
-        <div>
-          <div class="card-kicker">PROJECT INQUIRIES & BENCHMARK RUNS</div>
-          <h2>Evaluate a Scan Dataset</h2>
-          <p class="cta-copy">
-            Available for AEC consulting, pilot slab audits, and custom BIM spatial tooling. Looking for the open-source seismic and terrain commons? Explore <a href="project-enceladus.html" class="inline-link">Project Enceladus</a>.
-          </p>
-        </div>
-        <div class="cta-actions">
-          <a href="mailto:victor@victortweed.com?subject=Daedalus%20Spatial%20Analytics%20Inquiry" class="btn btn-primary">Initiate Contact</a>
+            <h2 class="pipeline-title">Concrete Verification Heat Maps</h2>
+            <p class="pipeline-copy">
+              High-density deviation analysis producing color-graded surface heat maps for concrete flatness, levelness, verification, and certification deliverables.
+            </p>
+            <ul class="pipeline-specs">
+              <li><span>Input</span>Field Scan &amp; Design Plane Reference</li>
+              <li><span>Output</span>Deviation Heat Maps &amp; Certification Reports</li>
+              <li><span>Use Case</span>Pour Verification, Structural QA/QC &amp; Sign-Off</li>
+            </ul>
+            <a href="mailto:victor@victortweed.com?subject=Concrete%20Verification%20Heat%20Map%20Inquiry" class="pipeline-link">
+              Request Sample Deliverable <span aria-hidden="true">→</span>
+            </a>
+          </article>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand">VICTOR TWEED</span>
-        <p class="footer-note">Designer, Engineer, Author & Architectural
+</body>
+</html>
